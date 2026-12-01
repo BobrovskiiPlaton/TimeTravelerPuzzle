@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c384630005cb7a14a8381355fa2f3c67, type: 3}
+  m_Name: Wood
+  m_EditorClassIdentifier: 
+  DisplayName: 
+  Icon: {fileID: 0}
+  WorldSprite: {fileID: 0}
+  AgedVariant: {fileID: 0}
+  ComponentsInPast: []
+  Stage: 1
+  PreviousStage: {fileID: 11400000, guid: bed96e365b751fa42a1c074253b4a23c, type: 2}
+  NextStage: {fileID: 11400000, guid: 1b08f7bad4c77a3478d906cff1e8d138, type: 2}

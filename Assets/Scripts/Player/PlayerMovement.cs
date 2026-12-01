@@ -6,6 +6,7 @@ public class PlayerMovement : MonoBehaviour
 {
     [Header("References")]
     public PlayerMovementStats MoveStats;
+    public bool AcceptLocalInput = true;
     [SerializeField] private Collider2D _feetColl;
     [SerializeField] private Collider2D _bodyColl;
 
@@ -62,11 +63,11 @@ public class PlayerMovement : MonoBehaviour
 
         if (_isGrounded)
         {
-            Move(MoveStats.GroundAcceleration, MoveStats.GroundDeceleration, InputManager.Movement);
+            Move(MoveStats.GroundAcceleration, MoveStats.GroundDeceleration, AcceptLocalInput ? InputManager.Movement : Vector2.zero);
         }
         else
         {
-            Move(MoveStats.AirAcceleration, MoveStats.AirDeceleration, InputManager.Movement);
+            Move(MoveStats.AirAcceleration, MoveStats.AirDeceleration, AcceptLocalInput ? InputManager.Movement : Vector2.zero);
         }
     }
 
@@ -79,7 +80,7 @@ public class PlayerMovement : MonoBehaviour
             TurnCheck(moveInput);
 
             Vector2 targetVelocity = Vector2.zero;
-            if (InputManager.RunIsHeld)
+            if (AcceptLocalInput && InputManager.RunIsHeld)
             {
                 targetVelocity = new Vector2(moveInput.x, 0f) * MoveStats.MaxRunSpeed;
             }
@@ -129,14 +130,14 @@ public class PlayerMovement : MonoBehaviour
     private void JumpChecks()
     {
         //WHEN WE PRESS THE JUMP BUTTON
-        if (InputManager.JumpWasPressed)
+        if (AcceptLocalInput && InputManager.JumpWasPressed)
         {
             _jumpBufferTimer = MoveStats.JumpBufferTime;
             _jumpReleasedDuringBuffer = false;
         }
 
         //WHEN WE RELEASE THE JUMP BUTTON
-        if (InputManager.JumpWasReleased)
+        if (AcceptLocalInput && InputManager.JumpWasReleased)
         {
             if (_jumpBufferTimer > 0f)
             {

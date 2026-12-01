@@ -177,7 +177,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 119421969}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Colliders
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -211,7 +211,7 @@ GameObject:
   m_Component:
   - component: {fileID: 368657278}
   - component: {fileID: 368657279}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Feet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -352,7 +352,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 819857015}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Colliders
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -386,7 +386,7 @@ GameObject:
   m_Component:
   - component: {fileID: 941796297}
   - component: {fileID: 941796298}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Feet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -446,7 +446,7 @@ GameObject:
   - component: {fileID: 1002195620}
   - component: {fileID: 1002195619}
   - component: {fileID: 1002195618}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Player 2
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -466,6 +466,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   MoveStats: {fileID: 11400000, guid: 60cec403f9501044db2455f5ff3d10b5, type: 2}
+  AcceptLocalInput: 1
   _feetColl: {fileID: 941796298}
   _bodyColl: {fileID: 1994714101}
 --- !u!50 &1002195619
@@ -698,7 +699,7 @@ GameObject:
   - component: {fileID: 1188642938}
   - component: {fileID: 1188642941}
   - component: {fileID: 1188642940}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Player
   m_TagString: Player
   m_Icon: {fileID: 0}
@@ -786,6 +787,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   MoveStats: {fileID: 11400000, guid: 60cec403f9501044db2455f5ff3d10b5, type: 2}
+  AcceptLocalInput: 1
   _feetColl: {fileID: 368657279}
   _bodyColl: {fileID: 1756116138}
 --- !u!50 &1188642941
@@ -3386,7 +3388,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1756116137}
   - component: {fileID: 1756116138}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3434,7 +3436,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1994714102}
   - component: {fileID: 1994714101}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
