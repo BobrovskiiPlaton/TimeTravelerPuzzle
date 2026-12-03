@@ -18,6 +18,7 @@ GameObject:
   - component: {fileID: 8607071015860415167}
   - component: {fileID: 6318896761449476006}
   - component: {fileID: 5411237556322912364}
+  - component: {fileID: 7821167278768229436}
   m_Layer: 6
   m_Name: Player
   m_TagString: Player
@@ -40,7 +41,7 @@ Transform:
   - {fileID: 8607071017303338167}
   - {fileID: 8607071017023646729}
   m_Father: {fileID: 0}
-  m_RootOrder: 2
+  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &8607071015860415162
 SpriteRenderer:
@@ -231,6 +232,19 @@ Animator:
   m_HasTransformHierarchy: 1
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorControllerStateOnDisable: 0
+--- !u!114 &7821167278768229436
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8607071015860415161}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db48ecfaaf1a1b64d84f0bc5d48064a8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _inventoryPrefab: {fileID: 5767644039991801503, guid: 0eaa5395795206141aae61d2002a4461, type: 3}
 --- !u!1 &8607071016358698600
 GameObject:
   m_ObjectHideFlags: 0

@@ -45,4 +45,20 @@ public class InventoryUI : MonoBehaviour
             if (_selectionFrames[i] != null)
                 _selectionFrames[i].enabled = i == _inventory.SelectedIndex;
     }
+    public void Initialize(Inventory inventory, PlayerMovement owner)
+    {
+        if (_inventory != null)
+            _inventory.Changed -= Refresh;
+
+        _inventory = inventory;
+        _owner = owner;
+
+        if (isActiveAndEnabled)
+            _inventory.Changed += Refresh;
+
+        if (_visibility != null)
+            _visibility.alpha = _owner.AcceptLocalInput ? 1f : 0f;
+
+        Refresh();
+    }
 }
