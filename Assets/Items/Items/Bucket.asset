@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: Bucket
   m_EditorClassIdentifier: 
   DisplayName: 
-  Icon: {fileID: 0}
-  WorldSprite: {fileID: 0}
+  Icon: {fileID: 21300000, guid: 141724ea6fb7e0e4988602852ffe212e, type: 3}
+  WorldSprite: {fileID: 21300000, guid: 141724ea6fb7e0e4988602852ffe212e, type: 3}
   Stage: 1
   PreviousVariant: {fileID: 0}
   AgedVariant: {fileID: 0}
