@@ -75,6 +75,17 @@ public class PlayerMovement : MonoBehaviour
 
     private void Move(float acceleration, float deceleration, Vector2 moveInput)
     {
+        float surfaceSpeed = 0f;
+
+        if (_isGrounded && _groundHit.collider != null)
+        {
+            DirectionalTile tile =
+                _groundHit.collider.GetComponent<DirectionalTile>();
+
+            if (tile != null)
+                surfaceSpeed = tile.Speed;
+        }
+
         if (moveInput != Vector2.zero)
         {
             TurnCheck(moveInput);
@@ -87,13 +98,13 @@ public class PlayerMovement : MonoBehaviour
             else { targetVelocity = new Vector2(moveInput.x, 0f) * MoveStats.MaxWalkSpeed; }
 
             _moveVelocity = Vector2.Lerp(_moveVelocity, targetVelocity, acceleration * Time.fixedDeltaTime);
-            _rb.velocity = new Vector2(_moveVelocity.x, _rb.velocity.y);
+            _rb.velocity = new Vector2(_moveVelocity.x + surfaceSpeed, _rb.velocity.y);
 
         }
         else if (moveInput == Vector2.zero)
         {
             _moveVelocity = Vector2.Lerp(_moveVelocity, Vector2.zero, deceleration * Time.fixedDeltaTime);
-            _rb.velocity = new Vector2(_moveVelocity.x, _rb.velocity.y);
+            _rb.velocity = new Vector2(_moveVelocity.x + surfaceSpeed, _rb.velocity.y);
         }
     }
 
@@ -472,5 +483,24 @@ public class PlayerMovement : MonoBehaviour
             Gizmos.DrawLine(previousPosition, drawPoint);
             previousPosition = drawPoint;
         }
+    }
+    public void ApplyBounce(Vector2 velocity)
+    {
+        VerticalVelocity = velocity.y;
+        _moveVelocity = new Vector2(velocity.x, 0f);
+
+        _isGrounded = false;
+        _isJumping = velocity.y > 0f;
+        _isFalling = velocity.y <= 0f;
+        _isFastFalling = false;
+        _isPastApexThreshold = false;
+        _bumpedHead = false;
+
+        _fastFallTime = 0f;
+        _timePastApexThreshold = 0f;
+        _jumpBufferTimer = 0f;
+        _coyoteTimer = 0f;
+
+        _rb.velocity = velocity;
     }
 }
