@@ -13,10 +13,11 @@ MonoBehaviour:
   m_Name: Metal
   m_EditorClassIdentifier: 
   DisplayName: 
-  Icon: {fileID: 0}
-  WorldSprite: {fileID: 0}
+  Icon: {fileID: 21300000, guid: 7f5708784f7c42543946128bdecbfc8a, type: 3}
+  WorldSprite: {fileID: 21300000, guid: 7f5708784f7c42543946128bdecbfc8a, type: 3}
+  Stage: 1
+  PreviousVariant: {fileID: 0}
   AgedVariant: {fileID: 0}
   ComponentsInPast: []
-  Stage: 1
   PreviousStage: {fileID: 11400000, guid: 92d6c9db0d4d81e4da4c1741688f0f29, type: 2}
   NextStage: {fileID: 11400000, guid: 5ddd950d24a50604d967a06c38606a02, type: 2}

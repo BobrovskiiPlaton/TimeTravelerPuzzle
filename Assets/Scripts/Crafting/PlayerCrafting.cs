@@ -19,7 +19,6 @@ public class PlayerCrafting : MonoBehaviour
     public bool CanCraft(CraftingRecipe recipe) => Inventory.CanCraft(recipe);
     public bool TryCraft(CraftingRecipe recipe) => Inventory.TryCraft(recipe);
 
-    // Для вызова из Unity UI. Нельзя крафтить за неактивного игрока.
     public void Craft(CraftingRecipe recipe)
     {
         if (AcceptLocalInput) TryCraft(recipe);

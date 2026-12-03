@@ -22,7 +22,6 @@ public class CraftingButton : MonoBehaviour
 
     private void LateUpdate()
     {
-        // Обновление при локальном переключении игроков, а не каждый кадр инвентаря.
         PlayerCrafting player = FindActivePlayer();
         if (player != _activePlayer) BindPlayer(player);
     }
