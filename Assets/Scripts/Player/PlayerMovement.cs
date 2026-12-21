@@ -54,6 +54,11 @@ public class PlayerMovement : MonoBehaviour
     {
         CountTimers();
         JumpChecks();
+
+        if (AcceptLocalInput && Input.GetKeyDown(KeyCode.R))
+        {
+            GetComponent<PlayerRestartVote>().ToggleVote();
+        }
     }
 
     private void FixedUpdate()
